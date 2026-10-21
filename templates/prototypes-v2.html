@@ -515,6 +515,30 @@
             box-shadow: 0 6px 22px rgba(255, 176, 32, 0.5);
         }
 
+        .proto-photo-btn {
+            display: none;
+            padding: 8px 18px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.08);
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 12.5px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+        .proto-photo-btn.show { display: inline-flex; align-items: center; gap: 6px; }
+        .proto-photo-btn:hover {
+            background: rgba(255, 255, 255, 0.16);
+            border-color: rgba(255, 255, 255, 0.4);
+            transform: translateY(-2px);
+        }
+
         /* ── Modern Integrated Navigation Bar (Replaces 34 messy dots!) ── */
         .proto-nav-bar {
             display: flex;
@@ -930,6 +954,7 @@
                             <h2 class="proto-title-v2" id="proto-name">3D UAV Body</h2>
                         </div>
                         <div class="proto-links-group">
+                            <a class="proto-photo-btn" id="proto-photo-link" href="#" target="_blank" rel="noopener">📷 Real Photo ↗</a>
                             <a class="proto-visit-btn" id="proto-visit" href="#" target="_blank" rel="noopener">Visit Project ↗</a>
                         </div>
                     </div>
@@ -947,7 +972,7 @@
                         </div>
                         <button class="proto-catalog-btn" id="catalog-trigger-btn" aria-label="Open Catalog">
                             <span>☰ Catalog</span>
-                            <span class="cat-count">34</span>
+                            <span class="cat-count">39</span>
                         </button>
                     </div>
                 </section>
@@ -957,7 +982,7 @@
         <!-- Search & Catalog Drawer -->
         <aside class="search-drawer" id="search-drawer">
             <div class="search-drawer-header">
-                <input type="text" id="search-input" class="search-input-field" placeholder="Search 34 prototypes..." data-i18n-placeholder="proto_search_placeholder" autocomplete="off">
+                <input type="text" id="search-input" class="search-input-field" placeholder="Search 39 prototypes..." data-i18n-placeholder="proto_search_placeholder" autocomplete="off">
                 <div class="search-program-filter" id="program-filter-bar">
                     <button class="filter-pill active" data-filter="ALL" onclick="filterByProgram('ALL')">ALL</button>
                     <button class="filter-pill" data-filter="SIG FBVV" onclick="filterByProgram('SIG FBVV')">SIG FBVV</button>
@@ -1041,7 +1066,7 @@
         }
         const sound = new SoundEngine();
 
-        /* ── Seed Dataset (All 34 RTU Prototypes 2026 - 100% Unique Kinds) ── */
+        /* ── Seed Dataset (All 39 RTU Prototypes 2026 - 100% Unique Kinds) ── */
         const SEED = [
             {id:"uav-3d",name:"3D UAV",name_lv:"3D UAV",prog:"SIG FBVV",trl:"TRL 6 · Prototype",desc:"Prototype of a 3D-printed unmanned aerial vehicle body with lightweight core structure.",desc_lv:"3D printēts bezpilota gaisa kuģa korpusa prototips.",kind:"uav3d",accent:"#7cf0b0",emoji:"🛸"},
             {id:"video-ant",name:"Video Signal Receiving Antennas",name_lv:"Video signāla uztveršanas antenas",prog:"SIG FBVV",trl:"TRL 5 · Lab Tested",desc:"Prototype of a UAV video receiving antenna array system.",desc_lv:"Bezpilota gaisa kuģa video uztveršanas sistēmas prototips.",kind:"antenna",accent:"#7cf0b0",emoji:"📡"},
@@ -1050,7 +1075,7 @@
             {id:"icesense-fbvv",name:"IceSense",name_lv:"IceSense",prog:"SIG FBVV",trl:"TRL 6 · Field Validated",desc:"Prototype of an ultrasonic ice thickness measurement sensor drill.",desc_lv:"Ledus biezuma mērīšanas sensora prototips ar ultraskaņas zondi.",kind:"ice",accent:"#7cf0b0",emoji:"🧊"},
             {id:"icesense-bci",name:"IceSense",name_lv:"IceSense",prog:"SIG BCI",trl:"TRL 6 · Field Validated",desc:"Remote polar ultrasonic ice telemetry beacon & solar communications mast.",desc_lv:"Ledus biezuma mērīšanas sensora telemetrijas stacija ar saules moduli.",kind:"icesense_beacon",accent:"#c4b5fd",emoji:"🧊"},
             {id:"hydrocontest",name:"LA Hydrocontest",name_lv:"LA Hydrocontest",prog:"SIG FBVV",trl:"TRL 6 · Operational",desc:"Prototype of a remotely controlled hydrofoil racing drone boat.",desc_lv:"Tālvadāmas laivas (drona) prototips.",kind:"boat",accent:"#7cf0b0",emoji:"⛵"},
-            {id:"velotraks",name:"Velotraks",name_lv:"Velotraks",prog:"SIG FBVV",trl:"TRL 5 · Enclosure Test",desc:"Prototype of a ventilated smart locker for cyclists' equipment and helmets.",desc_lv:"Vēdināma skapja prototips velosipēdistu ekipējumam.",kind:"locker",accent:"#7cf0b0",emoji:"🚲"},
+            {id:"velotraks",name:"Velotraks",name_lv:"Velotraks",prog:"SIG FBVV",trl:"TRL 5 · Enclosure Test",desc:"Prototype of a ventilated smart locker for cyclists' equipment and helmets.",desc_lv:"Vēdināma skapja prototips velosipēdistu ekipējumam.",kind:"locker",accent:"#7cf0b0",emoji:"🚲",photo:"/uploads/velotraks.jpg"},
             {id:"bruntor",name:"Bruntor",name_lv:"Bruntor",prog:"Liepāja project",trl:"TRL 7 · Field Platform",desc:"Remotely controllable heavy-duty electric cargo delivery platform.",desc_lv:"Tālvadāma platforma (Liepājas projekts).",kind:"rover",accent:"#f0bf79",emoji:"🤖"},
             {id:"bbk",name:"BBK (Battle Bot Kit)",name_lv:"BBK (kaujas robotu komplekts)",prog:"SIG Future Sandbox",trl:"TRL 6 · Arena Ready",desc:"Modular universal combat robot chassis & kinetic electronics kit.",desc_lv:"Universāls kaujas robotu komplekts.",kind:"battlebot",accent:"#b7f8ff",emoji:"⚔️"},
             {id:"baltic-snow",name:"Baltic Snow",name_lv:"Baltic Snow",prog:"SIG BCI",trl:"TRL 4 · Lab Synthesis",desc:"Prototype of cellulose-based biodegradable artificial snow compounding reactor.",desc_lv:"Celulozes mākslīgā sniega prototips.",kind:"snow",accent:"#c4b5fd",emoji:"❄️"},
@@ -1076,7 +1101,12 @@
             {id:"rj",name:"RJ – iCoDaCo",name_lv:"RJ – iCoDaCo",prog:"iCoDaCo",trl:"TRL 6 · Choreography",desc:"Crystalline choreographic refraction prism with expressive motion trajectory blades.",desc_lv:"Kristālisks horeogrāfijas refrakcijas prizmas prototips ar kustību asīm.",kind:"dance_prism",accent:"#f9a8d4",emoji:"🎭"},
             {id:"sd",name:"SD – iCoDaCo",name_lv:"SD – iCoDaCo",prog:"iCoDaCo",trl:"TRL 6 · Choreography",desc:"Choreographic harmonic metronome & sonic wave pendulum for spatial dancers.",desc_lv:"Horeogrāfiskais harmoniskais metronoms un skaņas viļņu svārsts.",kind:"dance_tempo",accent:"#67e8f3",emoji:"🎶"},
             {id:"fake-window",name:"Fake Window",name_lv:"Viltus logs",prog:"LG",trl:"TRL 6 · Circadian Rig",desc:"Circadian daylight simulator crafted from upcycled circular display panels.",desc_lv:"Izgatavots no pārstrādātiem ekrāniem; imitē logu ar dabisku dienasgaismu.",kind:"window",accent:"#fca5a5",emoji:"🪟"},
-            {id:"lg-repair",name:"LG Repair Workshops",name_lv:"LG remonta darbnīcas",prog:"LG",trl:"TRL 7 · Community Rig",desc:"Diagnostic workstation & tool bench for circular appliance repair & sustainability.",desc_lv:"Atvērtas darbnīcas un diagnostikas stends sadzīves tehnikas labošanai.",kind:"bench",accent:"#fca5a5",emoji:"🔧"}
+            {id:"lg-repair",name:"LG Repair Workshops",name_lv:"LG remonta darbnīcas",prog:"LG",trl:"TRL 7 · Community Rig",desc:"Diagnostic workstation & tool bench for circular appliance repair & sustainability.",desc_lv:"Atvērtas darbnīcas un diagnostikas stends sadzīves tehnikas labošanai.",kind:"bench",accent:"#fca5a5",emoji:"🔧"},
+            {id:"humico",name:"HUMICO",name_lv:"HUMICO",prog:"EIT / UNILAB",trl:"TRL 7 · Market Ready",desc:"Organic soil fertility & plant growth bio-stimulant extracted from Latvian peat. Enhances root resilience and agricultural yield.",desc_lv:"Organisks augsnes auglības un augu augšanas biostimulators, kas iegūts no Latvijas kūdras. Stiprina sakņu noturību un ražību.",kind:"humico",accent:"#22c55e",emoji:"🌱",photo:"/uploads/humico.jpg"},
+            {id:"fraudahub",name:"Frauda Hub",name_lv:"Frauda Hub",prog:"HPC & FinQuest",trl:"TRL 6 · Live Defense Edge",desc:"On-premise AI fraud & smishing defense gateway. Scans emails and SMS communications locally to provide real-time risk scores without data leaks.",desc_lv:"Lokāla mākslīgā intelekta kiberdrošības vārteja pikšķerēšanas un krāpniecības novēršanai reāllaikā bez sensitīvu datu noplūdes.",kind:"fraudahub",accent:"#00f0ff",emoji:"🛡️",photo:"/uploads/fraudahub.jpg"},
+            {id:"thoughttower",name:"Thought Tower (Glābjot saprātu)",name_lv:"Thought Tower (Glābjot saprātu)",prog:"PAP",trl:"TRL 8 · Published Game",desc:"Psychological strategy board game & therapeutic card system testing resilience against stress, anxiety, and emotional pressure.",desc_lv:"Psiholoģijas un stratēģijas galda spēle un terapeitisko kāršu komplekts noturības trenēšanai pret nemieru un spriedzi.",kind:"thoughttower",accent:"#f59e0b",emoji:"🧠",photo:"/uploads/thoughttower.jpg"},
+            {id:"expvr",name:"ExpVR (RimedinLab)",name_lv:"ExpVR (RimedinLab)",prog:"VIP · Medical XR",trl:"TRL 7 · Pediatric Clinical Beta",desc:"Pediatric medical VR familiarity application with custom-illustrated cardboard viewers to alleviate hospital anxiety in children.",desc_lv:"Pediatriskā medicīniskā VR lietotne ar mākslinieciski ilustrētām kartona brillēm bērnu stresa mazināšanai pirms slimnīcas procedūrām.",kind:"expvr",accent:"#38bdf8",emoji:"🥽",photo:"/uploads/expvr.png"},
+            {id:"agvibez",name:"AG Vibez",name_lv:"AG Vibez",prog:"Product Dev",trl:"TRL 6 · Haptic Wearable Rig",desc:"Tactile audio compression vest with embedded micromotor actuators and spatial vibration choreography for hearing-impaired users and music immersion.",desc_lv:"Taktilā audio kompresijas veste ar iegultiem vibromotoriem un telpisku frekvenču horeogrāfiju nedzirdīgajiem un padziļinātai mūzikas baudīšanai.",kind:"agvibez",accent:"#f97316",emoji:"🎽",photo:"/uploads/agvibez.png"}
         ];
 
         let locData = {};
@@ -2201,6 +2231,260 @@
                 g.add(thumb);
                 g.add(createLedMesh(0.035, a, 0, 0.12, 0.1));
                 return g;
+            },
+
+            humico(a) {
+                const g = new THREE.Group();
+                // 1. Organic Bio-stimulant Canister Bottle (Molded HDPE Polymer)
+                g.add(B(1.05, 1.45, 0.62, { color: '#f8fafc', metalness: 0.12, roughness: 0.38 }, 0, -0.05, 0));
+                g.add(B(0.85, 0.35, 0.58, { color: '#f8fafc', metalness: 0.12, roughness: 0.38 }, 0, 0.62, 0));
+                // Integrated Hollow Ergonomic Handle cutout
+                g.add(CY(0.12, 0.12, 0.85, { color: '#f1f5f9', metalness: 0.1, roughness: 0.35 }, 0.36, 0.15, 0));
+                g.add(B(0.18, 0.65, 0.38, '#1e293b', 0.22, 0.15, 0));
+
+                // Threaded Pour Spout Neck & Ribbed Dosing Cap
+                g.add(CY(0.18, 0.2, 0.22, { color: '#f8fafc', metalness: 0.15, roughness: 0.3 }, -0.22, 0.88, 0));
+                g.add(CY(0.22, 0.22, 0.32, { color: '#e2e8f0', metalness: 0.18, roughness: 0.4 }, -0.22, 1.05, 0));
+                for (let i = 0; i < 8; i++) {
+                    const ang = i * (Math.PI / 4);
+                    g.add(B(0.02, 0.28, 0.02, 'alum', -0.22 + Math.cos(ang) * 0.225, 1.05, Math.sin(ang) * 0.225));
+                }
+
+                // Front Recessed Product Label Panel
+                g.add(B(0.68, 0.95, 0.02, { color: '#fdfbf7', roughness: 0.65, metalness: 0.05 }, -0.12, -0.08, 0.32));
+                // Green Peat Leaf Organic Graphic Accent
+                g.add(CY(0.14, 0.14, 0.025, '#16a34a', -0.12, 0.18, 0.33, Math.PI / 2));
+                g.add(B(0.48, 0.08, 0.025, '#15803d', -0.12, -0.02, 0.33));
+                g.add(B(0.42, 0.04, 0.025, '#b45309', -0.12, -0.15, 0.33));
+
+                // Translucent Vertical Liquid Level Indicator Strip with dark amber peat extract inside
+                g.add(B(0.08, 1.15, 0.025, 'glass', -0.46, -0.05, 0.315));
+                g.add(B(0.05, 0.85, 0.02, { color: '#78350f', roughness: 0.2, metalness: 0.3 }, -0.46, -0.2, 0.32));
+
+                // 2. Accompanying Laboratory Glass Beaker with Peat Extract Solution
+                g.add(CY(0.32, 0.3, 0.72, 'glass', 0.92, -0.42, 0.15, 0, 0, 0, 24));
+                g.add(CY(0.28, 0.27, 0.52, { color: '#92400e', roughness: 0.15, metalness: 0.1, transparent: true, opacity: 0.88 }, 0.92, -0.5, 0.15));
+                for (let i = 0; i < 4; i++) {
+                    g.add(B(0.12, 0.015, 0.01, '#ffffff', 0.92, -0.65 + i * 0.12, 0.46));
+                }
+
+                // 3. Precision Pipette Dropper dispensing concentrate into beaker
+                g.add(CY(0.02, 0.008, 0.65, 'glass', 0.92, 0.15, 0.15));
+                g.add(CY(0.008, 0.008, 0.22, { color: '#78350f', metalness: 0.2, roughness: 0.2 }, 0.92, -0.15, 0.15));
+                g.add(SP(0.065, 'rubber', 0.92, 0.52, 0.15));
+                g.add(SP(0.02, '#92400e', 0.92, -0.25, 0.15));
+
+                g.add(createLedMesh(0.035, a, -0.22, 1.25, 0));
+                return g;
+            },
+
+            fraudahub(a) {
+                const g = new THREE.Group();
+                // 1. Sleek Enterprise Edge Server Chassis (Obsidian Brushed Aluminum)
+                g.add(B(1.65, 1.05, 1.15, 'titan', 0, 0, 0));
+                g.add(B(1.6, 1.0, 0.05, 'darkAlum', 0, 0, 0.58));
+                [[-0.68, -0.42], [0.68, -0.42], [-0.68, 0.42], [0.68, 0.42]].forEach(([fx, fz]) => {
+                    g.add(CY(0.08, 0.08, 0.06, 'rubber', fx, -0.55, fz));
+                });
+
+                // 2. High-Resolution Threat Analytics IPS Display Screen
+                g.add(B(0.72, 0.72, 0.02, 'screen', -0.05, 0.04, 0.61));
+                g.add(B(0.62, 0.08, 0.025, { color: '#030712', emissive: '#10b981', emissiveIntensity: 0.8 }, -0.05, 0.26, 0.62));
+                g.add(B(0.24, 0.12, 0.025, { color: '#022c22', emissive: '#22c55e', emissiveIntensity: 0.9 }, -0.2, 0.12, 0.62));
+                [-0.2, -0.1, 0, 0.1, 0.2].forEach((bx, idx) => {
+                    const barH = 0.15 + (idx % 3) * 0.08;
+                    g.add(B(0.06, barH, 0.025, { color: '#064e3b', emissive: '#00f0ff', emissiveIntensity: 0.85 }, -0.05 + bx, -0.15, 0.62));
+                });
+
+                // 3. Dual Vertical LED Light Pipes (Telemetry Pulse Guides)
+                [-0.56, -0.5].forEach((lx, li) => {
+                    g.add(B(0.028, 0.78, 0.03, { color: '#030712', emissive: li === 0 ? '#00f0ff' : '#10b981', emissiveIntensity: 1.2 }, lx, 0.04, 0.61));
+                });
+
+                // 4. Laser-Etched Cybersecurity Shield Emblem on Left Chassis Panel
+                g.add(B(0.26, 0.32, 0.015, 'chrome', -0.62, 0.04, 0.605));
+                g.add(CY(0.09, 0.02, 0.18, 'gold', -0.62, 0.04, 0.615, Math.PI / 2));
+
+                // 5. Dual Front-Facing SFP+ 10Gbps Fiber Transceivers with LC Cables
+                [0.48, 0.48].forEach((px, i) => {
+                    const py = 0.12 - i * 0.22;
+                    g.add(B(0.18, 0.12, 0.16, 'alum', px, py, 0.64));
+                    g.add(B(0.14, 0.08, 0.06, 'gold', px, py, 0.74));
+                    g.add(createLedMesh(0.018, '#22c55e', px - 0.03, py, 0.78));
+                    g.add(createLedMesh(0.018, '#00f0ff', px + 0.03, py, 0.78));
+                    g.add(CY(0.022, 0.022, 0.65, 'rubber', px, py, 1.05, Math.PI / 2));
+                });
+
+                // Management RJ45 Ethernet Port with Link/Act LEDs
+                g.add(B(0.14, 0.12, 0.08, 'darkAlum', 0.48, 0.34, 0.61));
+                g.add(createLedMesh(0.012, '#22c55e', 0.45, 0.41, 0.65));
+                g.add(createLedMesh(0.012, '#f59e0b', 0.51, 0.41, 0.65));
+
+                // 6. Top Intake Cooling Ventilation Slots
+                for (let i = -2; i <= 2; i++) {
+                    g.add(B(1.25, 0.02, 0.05, '#090d16', 0, 0.53, i * 0.14));
+                }
+                g.add(createLedMesh(0.04, a, 0.7, 0.42, 0.6));
+                return g;
+            },
+
+            thoughttower(a) {
+                const g = new THREE.Group();
+                // 1. Luxury Linen-Textured Rigid Game Box (Thought Tower / Glābjot saprātu)
+                g.add(B(1.4, 0.42, 1.85, { color: '#881337', roughness: 0.58, metalness: 0.12 }, 0, -0.32, 0));
+                const lid = B(1.44, 0.36, 1.9, { color: '#faf5ea', roughness: 0.75, metalness: 0.06 }, -0.22, 0.15, -0.15, -0.18, 0.12, 0.05);
+                g.add(lid);
+
+                // Front Cover Artwork / Title Emblem Plate
+                const titlePlate = B(1.15, 0.02, 1.55, { color: '#faf5ea', roughness: 0.6 }, -0.22, 0.34, -0.15, -0.18, 0.12, 0.05);
+                g.add(titlePlate);
+                g.add(B(0.85, 0.03, 0.22, '#9f1239', -0.22, 0.35, -0.15, -0.18, 0.12, 0.05));
+                g.add(TO(0.48, 0.016, 'gold', -0.22, 0.36, -0.15, Math.PI / 2));
+
+                // 2. Fanned Stack of Illustrated Therapeutic Emotion Cards
+                const cardColors = ['#f59e0b', '#10b981', '#06b6d4', '#ec4899', '#8b5cf6'];
+                cardColors.forEach((cc, ci) => {
+                    const ang = -0.35 + ci * 0.18;
+                    const cx = -0.55 + ci * 0.28;
+                    const cz = 0.55 + Math.sin(ci * 0.6) * 0.12;
+                    g.add(B(0.52, 0.015, 0.78, { color: '#fcfaf2', roughness: 0.5 }, cx, -0.42 + ci * 0.012, cz, 0, ang, 0));
+                    g.add(B(0.44, 0.02, 0.68, cc, cx, -0.41 + ci * 0.012, cz, 0, ang, 0));
+                    g.add(SP(0.08, '#ffffff', cx, -0.39 + ci * 0.012, cz));
+                });
+
+                // 3. Sculpted Emotion Avatar Character Tokens (Playable Figurines)
+                const char1 = new THREE.Group();
+                char1.position.set(0.45, -0.22, 0.45);
+                char1.add(SP(0.14, { color: '#f59e0b', roughness: 0.3, metalness: 0.2 }, 0, 0, 0));
+                char1.add(CO(0.05, 0.08, '#d97706', -0.08, 0.12, 0, 0, 0, 0.3));
+                char1.add(CO(0.05, 0.08, '#d97706', 0.08, 0.12, 0, 0, -0.3));
+                char1.add(SP(0.025, '#1e293b', -0.04, 0.02, 0.12));
+                char1.add(SP(0.025, '#1e293b', 0.04, 0.02, 0.12));
+                g.add(char1);
+
+                const char2 = new THREE.Group();
+                char2.position.set(0.68, -0.26, 0.15);
+                char2.add(SP(0.12, { color: '#06b6d4', roughness: 0.3, metalness: 0.2 }, 0, 0, 0));
+                char2.add(TO(0.13, 0.025, 'darkAlum', 0, 0.04, 0));
+                char2.add(SP(0.022, '#ffffff', -0.035, 0.02, 0.1));
+                char2.add(SP(0.022, '#ffffff', 0.035, 0.02, 0.1));
+                g.add(char2);
+
+                // 4. Polished Wooden D6 Game Die
+                const die = B(0.14, 0.14, 0.14, { color: '#d97706', roughness: 0.4, metalness: 0.1 }, 0.25, -0.42, 0.68, 0.3, 0.5, 0.2);
+                g.add(die);
+
+                g.add(createLedMesh(0.035, a, -0.22, 0.52, -0.15));
+                return g;
+            },
+
+            expvr(a) {
+                const g = new THREE.Group();
+                // 1. Folded Cardboard Pediatric VR Headset Chassis (Google Cardboard Form Factor)
+                g.add(B(1.42, 0.82, 0.95, { color: '#e5d7ba', roughness: 0.78, metalness: 0.08 }, 0, 0, 0));
+                g.add(B(0.38, 0.24, 0.22, '#181a20', 0, -0.32, 0.45));
+
+                // 2. Dual Biconvex 40mm Optical Lenses inside precision black eye cups
+                [-0.32, 0.32].forEach(lx => {
+                    g.add(CY(0.24, 0.24, 0.12, 'darkAlum', lx, 0.04, 0.44, Math.PI / 2));
+                    g.add(CY(0.21, 0.21, 0.04, 'glass', lx, 0.04, 0.48, Math.PI / 2));
+                    g.add(TO(0.2, 0.014, { color: '#38bdf8', emissive: '#0284c7', emissiveIntensity: 0.5 }, lx, 0.04, 0.49));
+                });
+
+                // 3. Front Smartphone Enclosure Flap with Printed Artwork (Rimedin Dream Cloud Design)
+                g.add(B(1.42, 0.82, 0.06, { color: '#bae6fd', roughness: 0.65, metalness: 0.05 }, 0, 0, -0.48));
+                g.add(B(1.25, 0.32, 0.015, '#fbcfe8', 0, 0.16, -0.52));
+                g.add(B(0.95, 0.24, 0.015, '#fef08a', -0.12, -0.18, -0.52));
+                g.add(B(0.32, 0.12, 0.02, 'alum', 0.42, -0.26, -0.52));
+                g.add(CY(0.08, 0.08, 0.04, 'chrome', 0, 0.42, -0.32));
+
+                // 4. Pediatric Hospital Companion Mascot (Low-Poly Friendly Deer / Cat from App)
+                const mascot = new THREE.Group();
+                mascot.position.set(0.95, -0.25, 0.15);
+                mascot.scale.set(0.85, 0.85, 0.85);
+                mascot.add(B(0.28, 0.22, 0.42, { color: '#d97706', roughness: 0.45 }, 0, 0, 0));
+                mascot.add(B(0.22, 0.2, 0.22, { color: '#b45309', roughness: 0.45 }, 0, 0.22, 0.18));
+                mascot.add(CO(0.05, 0.12, '#92400e', -0.07, 0.36, 0.15, 0, 0, 0.3));
+                mascot.add(CO(0.05, 0.12, '#92400e', 0.07, 0.36, 0.15, 0, 0, -0.3));
+                [[-0.1, 0.14], [0.1, 0.14], [-0.1, -0.14], [0.1, -0.14]].forEach(([mx, mz]) => {
+                    mascot.add(CY(0.035, 0.03, 0.24, '#92400e', mx, -0.18, mz));
+                });
+                mascot.add(SP(0.025, '#1e293b', -0.055, 0.24, 0.28));
+                mascot.add(SP(0.025, '#1e293b', 0.055, 0.24, 0.28));
+                g.add(mascot);
+
+                // 5. Adjustable Elastic Headstrap with tension buckles
+                [-0.71, 0.71].forEach((sx, i) => {
+                    g.add(B(0.04, 0.12, 0.45, 'rubber', sx, 0.04, 0.15));
+                    g.add(B(0.06, 0.14, 0.04, 'titan', sx, 0.04, 0.38));
+                });
+
+                g.add(createLedMesh(0.035, a, 0, 0.44, 0.42));
+                return g;
+            },
+
+            agvibez(a) {
+                const g = new THREE.Group();
+                // 1. Tactile Audio Compression Garment (Athletic Mannequin Torso)
+                g.add(CY(0.58, 0.45, 1.25, { color: '#272a33', roughness: 0.88, metalness: 0.08 }, 0, -0.05, 0, 0, 0, 0, 24));
+                g.add(B(1.42, 0.28, 0.52, { color: '#1f2229', roughness: 0.9, metalness: 0.06 }, 0, 0.52, 0));
+                [-0.72, 0.72].forEach((ax, i) => {
+                    const arm = CY(0.18, 0.15, 0.85, { color: '#272a33', roughness: 0.88, metalness: 0.08 }, ax, 0.15, 0, 0, 0, i === 0 ? 0.32 : -0.32);
+                    g.add(arm);
+                });
+
+                // Central Full-Length Metallic Zipper
+                g.add(B(0.03, 1.25, 0.03, 'chrome', 0, -0.05, 0.55));
+                g.add(B(0.04, 0.14, 0.03, 'alum', 0, 0.35, 0.58));
+
+                // Left Chest "AG VIBEZ" Brand Badge
+                g.add(B(0.22, 0.12, 0.02, 'alum', 0.28, 0.38, 0.52));
+                g.add(B(0.18, 0.04, 0.025, '#f97316', 0.28, 0.38, 0.53));
+
+                // 2. Distributed Haptic Actuator Nodes (Tactile Micromotor Discs)
+                const nodeCoords = [
+                    [-0.32, 0.32], [0.32, 0.32],
+                    [-0.22, 0.12], [0.22, 0.12],
+                    [-0.35, -0.15], [0.35, -0.15],
+                    [-0.18, -0.38], [0.18, -0.38],
+                    [-0.42, 0.48], [0.42, 0.48],
+                    [-0.65, 0.18], [0.65, 0.18]
+                ];
+                nodeCoords.forEach(([nx, ny]) => {
+                    const nz = 0.52 - Math.abs(nx) * 0.15;
+                    g.add(CY(0.07, 0.07, 0.03, 'darkAlum', nx, ny, nz, Math.PI / 2));
+                    g.add(CY(0.05, 0.05, 0.035, 'alum', nx, ny, nz, Math.PI / 2));
+                    g.add(TO(0.065, 0.008, { color: '#f97316', emissive: '#ea580c', emissiveIntensity: 0.6 }, nx, ny, nz));
+                });
+
+                // Conductive Flex-PCB Printed Wiring Traces connecting the nodes
+                nodeCoords.forEach(([nx, ny], idx) => {
+                    if (idx % 2 === 0 && nodeCoords[idx + 1]) {
+                        const next = nodeCoords[idx + 1];
+                        g.add(B(Math.abs(next[0] - nx), 0.012, 0.01, 'gold', (nx + next[0]) / 2, (ny + next[1]) / 2, 0.5));
+                    }
+                });
+
+                // 3. Lower Hem Magnetic Audio-DSP Controller Puck (Power / Volume / Mode)
+                g.add(CY(0.12, 0.12, 0.06, 'titan', 0.35, -0.52, 0.44, Math.PI / 2));
+                g.add(CY(0.09, 0.09, 0.07, 'alum', 0.35, -0.52, 0.45, Math.PI / 2));
+                g.add(createLedMesh(0.025, '#22c55e', 0.35, -0.52, 0.49));
+
+                // 4. Floating Companion Smartphone with Equalizer / Tactile Frequency App
+                const phone = new THREE.Group();
+                phone.position.set(0.95, -0.1, 0.25);
+                phone.rotation.y = -0.35;
+                phone.add(B(0.48, 0.95, 0.05, 'titan', 0, 0, 0));
+                phone.add(B(0.44, 0.9, 0.02, 'screen', 0, 0, 0.03));
+                for (let i = -3; i <= 3; i++) {
+                    const barH = 0.12 + Math.abs(Math.sin(i * 1.2)) * 0.25;
+                    phone.add(B(0.035, barH, 0.025, { color: '#ea580c', emissive: '#f97316', emissiveIntensity: 0.8 }, i * 0.05, 0.1, 0.04));
+                }
+                phone.add(SP(0.03, { color: '#38bdf8', emissive: '#0284c7', emissiveIntensity: 0.9 }, 0, -0.18, 0.04));
+                g.add(phone);
+
+                g.add(createLedMesh(0.04, a, 0, 0.68, 0));
+                return g;
             }
         };
 
@@ -2571,6 +2855,19 @@
             } else {
                 visitBtn.classList.remove('show');
             }
+
+            const photoBtn = document.getElementById('proto-photo-link');
+            if (photoBtn) {
+                if (p.photo) {
+                    photoBtn.href = p.photo;
+                    photoBtn.classList.add('show');
+                } else {
+                    photoBtn.classList.remove('show');
+                }
+            }
+
+            const catCount = document.querySelector('.cat-count');
+            if (catCount) catCount.textContent = prototypes.length;
 
             // Sync search drawer active item
             document.querySelectorAll('.search-result-item').forEach(el => {

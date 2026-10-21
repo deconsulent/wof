@@ -239,7 +239,10 @@
             "members_detected": "{count} PROFILES DETECTED",
             "language": "Language",
             "english": "English",
-            "latvian": "Latvian"
+            "latvian": "Latvian",
+            "proto_search_placeholder": "Search 39 prototypes...",
+            "proto_drag_hint": "⤹ Drag in any direction to orbit 360° · Scroll to zoom",
+            "proto_photo_label": "📷 Real Photo ↗"
         },
         lv: {
             "app_title": "Goda Siena",
@@ -467,7 +470,10 @@
             "members_detected": "NOTEIKTI {count} PROFILI",
             "language": "Valoda",
             "english": "Angļu",
-            "latvian": "Latviešu"
+            "latvian": "Latviešu",
+            "proto_search_placeholder": "Meklēt starp 39 prototipiem...",
+            "proto_drag_hint": "⤹ Velciet jebkurā virzienā, lai rotētu 360° · Ritiniet, lai pietuvinātu",
+            "proto_photo_label": "📷 Reāls Foto ↗"
         }
     };
 

@@ -98,8 +98,8 @@
       "title_lv": "Prototipi 2026",
       "subtitle": "Spatial Engineering & Design Showroom",
       "subtitle_lv": "Telpiskā inženierijas un dizaina izstāde",
-      "description": "Interactive 3D showcase of 34 engineering and design prototypes created at Riga Technical University.",
-      "description_lv": "Interaktīva 3D skate ar 34 inženierijas un dizaina prototipiem, kas radīti Rīgas Tehniskajā universitātē.",
+      "description": "Interactive 3D showcase of 39 engineering and design prototypes created at Riga Technical University.",
+      "description_lv": "Interaktīva 3D skate ar 39 inženierijas un dizaina prototipiem, kas radīti Rīgas Tehniskajā universitātē.",
       "lat": 56.95,
       "lng": 24.1,
       "radius": 50,
@@ -114,7 +114,8 @@
             "desc_lv": "3D printēts bezpilota gaisa kuģa korpusa prototips.",
             "kind": "uav3d",
             "accent": "#7cf0b0",
-            "emoji": "🛸"
+            "emoji": "🛸",
+            "prog_lv": "SIG FBVV"
           },
           {
             "id": "video-ant",
@@ -125,7 +126,8 @@
             "desc_lv": "Bezpilota gaisa kuģa video uztveršanas sistēmas prototips.",
             "kind": "antenna",
             "accent": "#7cf0b0",
-            "emoji": "📡"
+            "emoji": "📡",
+            "prog_lv": "SIG FBVV"
           },
           {
             "id": "crowdstate",
@@ -136,7 +138,8 @@
             "desc_lv": "Klientu plūsmas prognozēšanas sistēma — IoT un MI risinājums mikrouzņēmumu apmeklētāju plūsmas uzskaitei un prognozēšanai reāllaikā.",
             "kind": "iot",
             "accent": "#7cf0b0",
-            "emoji": "📊"
+            "emoji": "📊",
+            "prog_lv": "SIG FBVV"
           },
           {
             "id": "gravipen",
@@ -147,7 +150,8 @@
             "desc_lv": "Digitālās pildspalvas prototips.",
             "kind": "pen",
             "accent": "#7cf0b0",
-            "emoji": "🖊️"
+            "emoji": "🖊️",
+            "prog_lv": "SIG FBVV"
           },
           {
             "id": "icesense-fbvv",
@@ -158,7 +162,8 @@
             "desc_lv": "Ledus biezuma mērīšanas sensora prototips.",
             "kind": "ice",
             "accent": "#7cf0b0",
-            "emoji": "🧊"
+            "emoji": "🧊",
+            "prog_lv": "SIG FBVV"
           },
           {
             "id": "icesense-bci",
@@ -169,7 +174,8 @@
             "desc_lv": "Ledus biezuma mērīšanas sensora prototips.",
             "kind": "icesense_beacon",
             "accent": "#c4b5fd",
-            "emoji": "🧊"
+            "emoji": "🧊",
+            "prog_lv": "SIG BCI"
           },
           {
             "id": "hydrocontest",
@@ -180,7 +186,8 @@
             "desc_lv": "Tālvadāmas laivas (drona) prototips.",
             "kind": "boat",
             "accent": "#7cf0b0",
-            "emoji": "⛵"
+            "emoji": "⛵",
+            "prog_lv": "SIG FBVV"
           },
           {
             "id": "velotraks",
@@ -191,7 +198,9 @@
             "desc_lv": "Vēdināma skapja prototips velosipēdistu ekipējumam.",
             "kind": "locker",
             "accent": "#7cf0b0",
-            "emoji": "🚲"
+            "emoji": "🚲",
+            "photo": "/uploads/velotraks.jpg",
+            "prog_lv": "SIG FBVV"
           },
           {
             "id": "bruntor",
@@ -202,7 +211,8 @@
             "desc_lv": "Tālvadāma platforma (Liepājas projekts).",
             "kind": "rover",
             "accent": "#f0bf79",
-            "emoji": "🤖"
+            "emoji": "🤖",
+            "prog_lv": "Liepāja project"
           },
           {
             "id": "bbk",
@@ -213,7 +223,8 @@
             "desc_lv": "Universāls kaujas robotu komplekts.",
             "kind": "battlebot",
             "accent": "#b7f8ff",
-            "emoji": "⚔️"
+            "emoji": "⚔️",
+            "prog_lv": "SIG Future Sandbox"
           },
           {
             "id": "baltic-snow",
@@ -224,7 +235,8 @@
             "desc_lv": "Celulozes mākslīgā sniega prototips.",
             "kind": "snow",
             "accent": "#c4b5fd",
-            "emoji": "❄️"
+            "emoji": "❄️",
+            "prog_lv": "SIG BCI"
           },
           {
             "id": "hearme-bci",
@@ -235,7 +247,8 @@
             "desc_lv": "Tīmekļa lietotne saziņai zīmju valodā: runas pārvēršana tekstā reāllaikā, teksta pārvēršana žestos, virtuālie zīmju valodas avatari, lomu režīmi nedzirdīgajiem / dzirdīgajiem / tulkiem un droši WebRTC videozvani.",
             "kind": "hearme",
             "accent": "#c4b5fd",
-            "emoji": "🤟"
+            "emoji": "🤟",
+            "prog_lv": "SIG BCI"
           },
           {
             "id": "hearme-fvl",
@@ -246,7 +259,8 @@
             "desc_lv": "Tīmekļa lietotne saziņai zīmju valodā: runas pārvēršana tekstā reāllaikā, teksta pārvēršana žestos, virtuālie zīmju valodas avatari, lomu režīmi nedzirdīgajiem / dzirdīgajiem / tulkiem un droši WebRTC videozvani.",
             "kind": "hearme_mobile",
             "accent": "#f0bf79",
-            "emoji": "🤟"
+            "emoji": "🤟",
+            "prog_lv": "SIG FVL"
           },
           {
             "id": "priede",
@@ -257,7 +271,8 @@
             "desc_lv": "Programmēšanas apmācību platformas prototips.",
             "kind": "laptop",
             "accent": "#c4b5fd",
-            "emoji": "💻"
+            "emoji": "💻",
+            "prog_lv": "SIG BCI"
           },
           {
             "id": "spoks",
@@ -268,7 +283,8 @@
             "desc_lv": "Kravas bezpilota gaisa kuģa prototips.",
             "kind": "cargodrone",
             "accent": "#c4b5fd",
-            "emoji": "📦"
+            "emoji": "📦",
+            "prog_lv": "SIG BCI"
           },
           {
             "id": "urbndine",
@@ -279,7 +295,8 @@
             "desc_lv": "Viesmīlības operētājsistēma pilnam ciklam reāllaikā: viesu pasūtījumi, darbs pie galdiem, virtuves izpilde, Bolt Food un Wolt piegāžu integrācijas, fiskālā druka un biznesa analītika vienotā mākoņa sistēmā.",
             "kind": "urbn",
             "accent": "#f0bf79",
-            "emoji": "🍔"
+            "emoji": "🍔",
+            "prog_lv": "SIG FVL"
           },
           {
             "id": "plusma",
@@ -290,7 +307,8 @@
             "desc_lv": "Digitāla piezīmju lietotne STEM studentiem un profesionāļiem; automatizē matemātisko darbību ievadi, rediģēšanu un grafiku zīmēšanu.",
             "kind": "notebook",
             "accent": "#f0bf79",
-            "emoji": "📐"
+            "emoji": "📐",
+            "prog_lv": "SIG FVL"
           },
           {
             "id": "pink-patch",
@@ -301,7 +319,8 @@
             "desc_lv": "mRNS pretvīrusu plāksteris konjunktivīta ārstēšanai.",
             "kind": "patch",
             "accent": "#f9a8d4",
-            "emoji": "🩹"
+            "emoji": "🩹",
+            "prog_lv": "SIG III (Swap the Problem)"
           },
           {
             "id": "smart-store",
@@ -312,7 +331,8 @@
             "desc_lv": "Vieda krājumu un iepirkumu plānošanas sistēma farmācijas materiāliem.",
             "kind": "shelf",
             "accent": "#f9a8d4",
-            "emoji": "🏪"
+            "emoji": "🏪",
+            "prog_lv": "SIG III (Swap the Problem)"
           },
           {
             "id": "core",
@@ -323,7 +343,8 @@
             "desc_lv": "Automatizēta laboratorijas datu ievades un integrācijas sistēma LIMS.",
             "kind": "lab",
             "accent": "#f9a8d4",
-            "emoji": "🧬"
+            "emoji": "🧬",
+            "prog_lv": "SIG III (Swap the Problem)"
           },
           {
             "id": "smart-cabinet",
@@ -334,7 +355,8 @@
             "desc_lv": "Vieda zāļu uzglabāšanas sistēma ar automātisku krājumu uzskaiti.",
             "kind": "cabinet",
             "accent": "#f9a8d4",
-            "emoji": "💊"
+            "emoji": "💊",
+            "prog_lv": "SIG III (Swap the Problem)"
           },
           {
             "id": "vitamatch",
@@ -345,7 +367,8 @@
             "desc_lv": "Personalizēta vitamīnu dzērienu pagatavošanas sistēma.",
             "kind": "vita",
             "accent": "#f9a8d4",
-            "emoji": "🧃"
+            "emoji": "🧃",
+            "prog_lv": "SIG III (Swap the Problem)"
           },
           {
             "id": "medbin",
@@ -356,7 +379,8 @@
             "desc_lv": "Automatizēta zāļu atkritumu šķirošanas sistēma.",
             "kind": "bin",
             "accent": "#f9a8d4",
-            "emoji": "♻️"
+            "emoji": "♻️",
+            "prog_lv": "SIG III (Swap the Problem)"
           },
           {
             "id": "biobot",
@@ -367,7 +391,8 @@
             "desc_lv": "Robotizēta farmaceitisko notekūdeņu attīrīšanas sistēma antibiotiku atlieku samazināšanai.",
             "kind": "floatbot",
             "accent": "#f9a8d4",
-            "emoji": "🌊"
+            "emoji": "🌊",
+            "prog_lv": "SIG III (Swap the Problem)"
           },
           {
             "id": "haps",
@@ -378,7 +403,8 @@
             "desc_lv": "Vienkāršināts lielaugstuma pseidosatelīts — 3D printēts bezpilota lidaparāta prototips.",
             "kind": "haps",
             "accent": "#fde68a",
-            "emoji": "🛰️"
+            "emoji": "🛰️",
+            "prog_lv": "SIG III – VIP"
           },
           {
             "id": "xrmed",
@@ -389,7 +415,8 @@
             "desc_lv": "VR lietotne bērniem, kas ļauj virtuāli iepazīt slimnīcas vidi pirms hospitalizācijas, mazinot trauksmi.",
             "kind": "vr",
             "accent": "#fde68a",
-            "emoji": "🥽"
+            "emoji": "🥽",
+            "prog_lv": "SIG III – VIP"
           },
           {
             "id": "uav-robotics",
@@ -400,7 +427,8 @@
             "desc_lv": "Autonoms bezpilota lidaparāts ar MI un datorredzi; orientējas arī vidē ar ierobežotu GPS.",
             "kind": "aidrone",
             "accent": "#fde68a",
-            "emoji": "🤖"
+            "emoji": "🤖",
+            "prog_lv": "SIG III – VIP"
           },
           {
             "id": "lunar",
@@ -411,7 +439,8 @@
             "desc_lv": "Mēness rovera energosistēmas prototips samazinātā mērogā, siltumu elektroenerģijā pārvēršot ar termoakustiku.",
             "kind": "lunar",
             "accent": "#fde68a",
-            "emoji": "🌙"
+            "emoji": "🌙",
+            "prog_lv": "SIG III – VIP"
           },
           {
             "id": "ab",
@@ -424,7 +453,8 @@
             "accent": "#93c5fd",
             "emoji": "💃",
             "url": "",
-            "photo": ""
+            "photo": "",
+            "prog_lv": "iCoDaCo Design Sprint"
           },
           {
             "id": "pd",
@@ -437,7 +467,8 @@
             "accent": "#c4b5fd",
             "emoji": "🕺",
             "url": "",
-            "photo": ""
+            "photo": "",
+            "prog_lv": "iCoDaCo Design Sprint"
           },
           {
             "id": "rj",
@@ -450,7 +481,8 @@
             "accent": "#f9a8d4",
             "emoji": "🎭",
             "url": "",
-            "photo": ""
+            "photo": "",
+            "prog_lv": "iCoDaCo Design Sprint"
           },
           {
             "id": "sd",
@@ -463,7 +495,8 @@
             "accent": "#67e8f3",
             "emoji": "🎶",
             "url": "",
-            "photo": ""
+            "photo": "",
+            "prog_lv": "iCoDaCo Design Sprint"
           },
           {
             "id": "fake-window",
@@ -474,7 +507,8 @@
             "desc_lv": "Izgatavots no pārstrādātiem veciem ekrāniem; imitē logu ar dabisku dienasgaismu un mainīgām debesīm. Dod nolietotai elektronikai otro dzīvi.",
             "kind": "window",
             "accent": "#fca5a5",
-            "emoji": "🪟"
+            "emoji": "🪟",
+            "prog_lv": "LG x RTU x Hannam"
           },
           {
             "id": "lg-repair",
@@ -485,7 +519,73 @@
             "desc_lv": "Atvērtas darbnīcas, kur iemācīties labot LG sadzīves tehniku. Pagarina ierīču mūžu, mazina e-atkritumus un attīsta praktiskas prasmes.",
             "kind": "bench",
             "accent": "#fca5a5",
-            "emoji": "🔧"
+            "emoji": "🔧",
+            "prog_lv": "LG x RTU x Hannam"
+          },
+          {
+            "id": "humico",
+            "name": "HUMICO",
+            "name_lv": "HUMICO",
+            "prog": "EIT / UNILAB",
+            "desc": "Organic soil fertility & plant growth bio-stimulant extracted from Latvian peat. Enhances root resilience and agricultural yield.",
+            "desc_lv": "Organisks augsnes auglības un augu augšanas biostimulators, kas iegūts no Latvijas kūdras. Stiprina sakņu noturību un ražību.",
+            "kind": "humico",
+            "accent": "#22c55e",
+            "emoji": "🌱",
+            "photo": "/uploads/humico.jpg",
+            "prog_lv": "EIT / UNILAB"
+          },
+          {
+            "id": "fraudahub",
+            "name": "Frauda Hub",
+            "name_lv": "Frauda Hub",
+            "prog": "HPC & FinQuest",
+            "desc": "On-premise AI fraud & smishing defense gateway. Scans emails and SMS communications locally to provide real-time risk scores without data leaks.",
+            "desc_lv": "Lokāla mākslīgā intelekta kiberdrošības vārteja pikšķerēšanas un krāpniecības novēršanai reāllaikā bez sensitīvu datu noplūdes.",
+            "kind": "fraudahub",
+            "accent": "#00f0ff",
+            "emoji": "🛡️",
+            "photo": "/uploads/fraudahub.jpg",
+            "prog_lv": "HPC & FinQuest"
+          },
+          {
+            "id": "thoughttower",
+            "name": "Thought Tower (Glābjot saprātu)",
+            "name_lv": "Thought Tower (Glābjot saprātu)",
+            "prog": "PAP",
+            "desc": "Psychological strategy board game & therapeutic card system testing resilience against stress, anxiety, and emotional pressure.",
+            "desc_lv": "Psiholoģijas un stratēģijas galda spēle un terapeitisko kāršu komplekts noturības trenēšanai pret nemieru un spriedzi.",
+            "kind": "thoughttower",
+            "accent": "#f59e0b",
+            "emoji": "🧠",
+            "photo": "/uploads/thoughttower.jpg",
+            "prog_lv": "PAP"
+          },
+          {
+            "id": "expvr",
+            "name": "ExpVR (RimedinLab)",
+            "name_lv": "ExpVR (RimedinLab)",
+            "prog": "VIP · Medical XR",
+            "desc": "Pediatric medical VR familiarity application with custom-illustrated cardboard viewers to alleviate hospital anxiety in children.",
+            "desc_lv": "Pediatriskā medicīniskā VR lietotne ar mākslinieciski ilustrētām kartona brillēm bērnu stresa mazināšanai pirms slimnīcas procedūrām.",
+            "kind": "expvr",
+            "accent": "#38bdf8",
+            "emoji": "🥽",
+            "photo": "/uploads/expvr.png",
+            "prog_lv": "VIP · Medical XR"
+          },
+          {
+            "id": "agvibez",
+            "name": "AG Vibez",
+            "name_lv": "AG Vibez",
+            "prog": "Product Dev",
+            "desc": "Tactile audio compression vest with embedded micromotor actuators and spatial vibration choreography for hearing-impaired users and music immersion.",
+            "desc_lv": "Taktilā audio kompresijas veste ar iegultiem vibromotoriem un telpisku frekvenču horeogrāfiju nedzirdīgajiem un padziļinātai mūzikas baudīšanai.",
+            "kind": "agvibez",
+            "accent": "#f97316",
+            "emoji": "🎽",
+            "photo": "/uploads/agvibez.png",
+            "prog_lv": "Product Dev"
           }
         ]
       }
