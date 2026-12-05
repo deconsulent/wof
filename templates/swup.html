@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
     <title>Team Profile Projection</title>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Montserrat:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
-    <script src="../db-shim.js?v=20260928b"></script>
+    <script src="../db-shim.js?v=20261205"></script>
     <script src="../i18n.js?v=20260928b"></script>
     <style>
         :root {
@@ -558,7 +558,7 @@
                 return `../uploads/${cleanPath}`;
             }
             if (window.location.hostname.includes('vercel.app')) {
-                return `https://vbscjdjzisdyohurjsro.supabase.co/storage/v1/object/public/images/uploads/${cleanPath}`;
+                return `/uploads/${cleanPath}`;
             }
             return `/uploads/${cleanPath}`;
         }
@@ -573,7 +573,7 @@
             }
             if (!img.dataset.triedCdn && clean) {
                 img.dataset.triedCdn = '1';
-                img.src = `https://vbscjdjzisdyohurjsro.supabase.co/storage/v1/object/public/images/uploads/${clean}`;
+                img.src = `/uploads/${clean}`;
                 return;
             }
             img.style.display = 'none';

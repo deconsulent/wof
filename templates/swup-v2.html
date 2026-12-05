@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Montserrat:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script src="../db-shim.js?v=20260928b"></script>
+    <script src="../db-shim.js?v=20261205"></script>
     <script src="../i18n.js?v=20260928b"></script>
     <style>
         :root {
@@ -641,7 +641,7 @@
                     data: {
                         teamName: "TEAM SWUP",
                         teamPhoto: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
-                        teamDestination: "https://df-virtual-cards.vercel.app",
+                        teamDestination: "https://urbncard.vercel.app",
                         members: [
                             { id: "pranika", name: "Pranika", role: "Design Lead", specialty: "UX & Prototyping", accent: "#54e8ff" },
                             { id: "shiv", name: "Shiv", role: "Tech Lead", specialty: "Full-Stack AR", accent: "#ffd043" }
@@ -663,7 +663,7 @@
                 return `../uploads/${cleanPath}`;
             }
             if (window.location.hostname.includes('vercel.app')) {
-                return `https://vbscjdjzisdyohurjsro.supabase.co/storage/v1/object/public/images/uploads/${cleanPath}`;
+                return `/uploads/${cleanPath}`;
             }
             return `/uploads/${cleanPath}`;
         }
@@ -678,7 +678,7 @@
             }
             if (!img.dataset.triedCdn && clean) {
                 img.dataset.triedCdn = '1';
-                img.src = `https://vbscjdjzisdyohurjsro.supabase.co/storage/v1/object/public/images/uploads/${clean}`;
+                img.src = `/uploads/${clean}`;
                 return;
             }
             img.style.display = 'none';
@@ -738,7 +738,7 @@
         }
 
         function openMemberCard(memberId) {
-            const dest = `https://df-virtual-cards.vercel.app?member=${encodeURIComponent(memberId)}`;
+            const dest = `https://urbncard.vercel.app?member=${encodeURIComponent(memberId)}`;
             window.open(dest, '_blank');
         }
 
