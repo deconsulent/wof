@@ -202,14 +202,14 @@
             "gps_not_at_location_title": "Not at the Physical Location",
             "gps_distance_away_msg": "This Wall of Fame screen is located {dist} away from you at RTU.",
             "gps_preview_prompt": "Would you like to explore this screen in Remote Preview Mode?",
-            "gps_enter_preview_btn": "⚡ Explore in Preview Mode ↗",
-            "gps_preview_active_banner": "📍 REMOTE PREVIEW MODE · PHYSICAL SCREEN IS {dist} AWAY",
+            "gps_enter_preview_btn": "Explore in Preview Mode ↗",
+            "gps_preview_active_banner": "REMOTE PREVIEW MODE · PHYSICAL SCREEN IS {dist} AWAY",
             "gps_checking": "Verifying physical location...",
-            "gps_verified": "📍 Location Verified (In Range)",
+            "gps_verified": "Location Verified (In Range)",
             "gps_out_of_range": "You are currently {dist} away from this Wall of Fame (Required within ±10-15 ft / ~5m).",
             "gps_permission_denied": "Location access was denied. Please enable GPS permissions to verify you are at the physical installation.",
-            "gps_retry_btn": "🔄 Check Location Again",
-            "gps_preview_badge": "📍 Preview / Remote Mode",
+            "gps_retry_btn": "Check Location Again",
+            "gps_preview_badge": "Preview / Remote Mode",
 
             // Login Screen
             "login_title": "Wall of Fame",
@@ -433,14 +433,14 @@
             "gps_not_at_location_title": "Jūs Neesat Fiziskajā Lokācijā",
             "gps_distance_away_msg": "Šis Goda Sienas ekrāns atrodas {dist} attālumā no jums RTU.",
             "gps_preview_prompt": "Vai vēlaties izpētīt šo ekrānu attālinātajā priekšskatījuma režīmā?",
-            "gps_enter_preview_btn": "⚡ Izpētīt Priekšskatījuma Režīmā ↗",
-            "gps_preview_active_banner": "📍 ATTĀLINĀTS PRIEKŠSKATĪJUMS · FIZISKAIS EKRĀNS IR {dist} ATTĀLUMĀ",
+            "gps_enter_preview_btn": "Izpētīt Priekšskatījuma Režīmā ↗",
+            "gps_preview_active_banner": "ATTĀLINĀTS PRIEKŠSKATĪJUMS · FIZISKAIS EKRĀNS IR {dist} ATTĀLUMĀ",
             "gps_checking": "Pārbauda fizisko lokāciju...",
-            "gps_verified": "📍 Lokācija Apstiprināta (Diapazonā)",
+            "gps_verified": "Lokācija Apstiprināta (Diapazonā)",
             "gps_out_of_range": "Jūs pašlaik atrodaties {dist} attālumā no šīs Goda Sienas (Nepieciešams diapazonā ±10-15 pēdas / ~5m).",
             "gps_permission_denied": "Piekļuve atrašanās vietai tika liegta. Lūdzu, iespējojiet GPS atļaujas, lai apstiprinātu klātbūtni.",
-            "gps_retry_btn": "🔄 Pārbaudīt lokāciju vēlreiz",
-            "gps_preview_badge": "📍 Priekšskatījuma / Attālinātais Režīms",
+            "gps_retry_btn": "Pārbaudīt lokāciju vēlreiz",
+            "gps_preview_badge": "Priekšskatījuma / Attālinātais Režīms",
 
             // Login Screen
             "login_title": "Goda Siena",
@@ -587,10 +587,10 @@
         return `
             <div class="lang-switcher ${customClass}" role="group" aria-label="Language Selector" style="pointer-events: auto; z-index: 9999;">
                 <button type="button" class="lang-switcher-btn ${isEn ? 'active' : ''}" data-lang="en" onclick="event.stopPropagation(); window.i18n.setLanguage('en')" style="pointer-events: auto; cursor: pointer;">
-                    🇬🇧 EN
+                    EN
                 </button>
                 <button type="button" class="lang-switcher-btn ${isLv ? 'active' : ''}" data-lang="lv" onclick="event.stopPropagation(); window.i18n.setLanguage('lv')" style="pointer-events: auto; cursor: pointer;">
-                    🇱🇻 LV
+                    LV
                 </button>
             </div>
         `;
