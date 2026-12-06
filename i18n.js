@@ -110,10 +110,10 @@
             "tag_3d_models": "Parametric 3D",
             "tag_searchable": "Searchable",
             "tag_ar_carousel": "AR Carousel",
-            "proto_search_placeholder": "Search 34 prototypes by name, category, or lab...",
+            "proto_search_placeholder": "Search prototypes by name, category, or lab...",
             "proto_browse_hint": "‹ › Navigate · 360° Free Orbit",
             "proto_drag_hint": "Drag in any direction to orbit 360° · Scroll to zoom · Scrubber to browse",
-            "proto_perm_hint": "Explore 34 innovative engineering & design prototypes developed at Riga Technical University. Orbit freely in 360°, inspect specifications, and discover the future of Baltic technology.",
+            "proto_perm_hint": "Explore innovative engineering & design prototypes developed at Riga Technical University. Orbit freely in 360°, inspect specifications, and discover the future of Baltic technology.",
             "proto_visit": "Visit Project ↗",
             "proto_no_results": "No prototypes found.",
             "proto_items": "prototypes",
@@ -202,14 +202,14 @@
             "gps_not_at_location_title": "Not at the Physical Location",
             "gps_distance_away_msg": "This Wall of Fame screen is located {dist} away from you at RTU.",
             "gps_preview_prompt": "Would you like to explore this screen in Remote Preview Mode?",
-            "gps_enter_preview_btn": "Explore in Preview Mode ↗",
-            "gps_preview_active_banner": "REMOTE PREVIEW MODE · PHYSICAL SCREEN IS {dist} AWAY",
+            "gps_enter_preview_btn": "⚡ Explore in Preview Mode ↗",
+            "gps_preview_active_banner": "📍 REMOTE PREVIEW MODE · PHYSICAL SCREEN IS {dist} AWAY",
             "gps_checking": "Verifying physical location...",
-            "gps_verified": "Location Verified (In Range)",
+            "gps_verified": "📍 Location Verified (In Range)",
             "gps_out_of_range": "You are currently {dist} away from this Wall of Fame (Required within ±10-15 ft / ~5m).",
             "gps_permission_denied": "Location access was denied. Please enable GPS permissions to verify you are at the physical installation.",
-            "gps_retry_btn": "Check Location Again",
-            "gps_preview_badge": "Preview / Remote Mode",
+            "gps_retry_btn": "🔄 Check Location Again",
+            "gps_preview_badge": "📍 Preview / Remote Mode",
 
             // Login Screen
             "login_title": "Wall of Fame",
@@ -240,7 +240,7 @@
             "language": "Language",
             "english": "English",
             "latvian": "Latvian",
-            "proto_search_placeholder": "Search 39 prototypes...",
+            "proto_search_placeholder": "Search prototypes...",
             "proto_drag_hint": "⤹ Drag in any direction to orbit 360° · Scroll to zoom",
             "proto_photo_label": "📷 Real Photo ↗"
         },
@@ -341,7 +341,7 @@
             "tag_3d_models": "Parametrisks 3D",
             "tag_searchable": "Meklējams",
             "tag_ar_carousel": "AR Karuselis",
-            "proto_search_placeholder": "Meklēt 34 prototipos pēc nosaukuma, programmas vai nozares...",
+            "proto_search_placeholder": "Meklēt prototipus pēc nosaukuma, programmas vai nozares...",
             "proto_browse_hint": "‹ › Pārlūkot · 360° Brīva Rotācija",
             "proto_drag_hint": "Velciet jebkurā virzienā 360° apskatei · Ritiniet tālummaiņai · Izmantojiet slīdni",
             "proto_perm_hint": "Iespējojiet kameru, lai novietotu katra prototipa hologrammu savā telpā. Velciet 3D skatu, lai pagrieztu, izmantojiet bultiņas pārlūkošanai.",
@@ -433,14 +433,14 @@
             "gps_not_at_location_title": "Jūs Neesat Fiziskajā Lokācijā",
             "gps_distance_away_msg": "Šis Goda Sienas ekrāns atrodas {dist} attālumā no jums RTU.",
             "gps_preview_prompt": "Vai vēlaties izpētīt šo ekrānu attālinātajā priekšskatījuma režīmā?",
-            "gps_enter_preview_btn": "Izpētīt Priekšskatījuma Režīmā ↗",
-            "gps_preview_active_banner": "ATTĀLINĀTS PRIEKŠSKATĪJUMS · FIZISKAIS EKRĀNS IR {dist} ATTĀLUMĀ",
+            "gps_enter_preview_btn": "⚡ Izpētīt Priekšskatījuma Režīmā ↗",
+            "gps_preview_active_banner": "📍 ATTĀLINĀTS PRIEKŠSKATĪJUMS · FIZISKAIS EKRĀNS IR {dist} ATTĀLUMĀ",
             "gps_checking": "Pārbauda fizisko lokāciju...",
-            "gps_verified": "Lokācija Apstiprināta (Diapazonā)",
+            "gps_verified": "📍 Lokācija Apstiprināta (Diapazonā)",
             "gps_out_of_range": "Jūs pašlaik atrodaties {dist} attālumā no šīs Goda Sienas (Nepieciešams diapazonā ±10-15 pēdas / ~5m).",
             "gps_permission_denied": "Piekļuve atrašanās vietai tika liegta. Lūdzu, iespējojiet GPS atļaujas, lai apstiprinātu klātbūtni.",
-            "gps_retry_btn": "Pārbaudīt lokāciju vēlreiz",
-            "gps_preview_badge": "Priekšskatījuma / Attālinātais Režīms",
+            "gps_retry_btn": "🔄 Pārbaudīt lokāciju vēlreiz",
+            "gps_preview_badge": "📍 Priekšskatījuma / Attālinātais Režīms",
 
             // Login Screen
             "login_title": "Goda Siena",
@@ -471,7 +471,7 @@
             "language": "Valoda",
             "english": "Angļu",
             "latvian": "Latviešu",
-            "proto_search_placeholder": "Meklēt starp 39 prototipiem...",
+            "proto_search_placeholder": "Meklēt starp prototipiem...",
             "proto_drag_hint": "⤹ Velciet jebkurā virzienā, lai rotētu 360° · Ritiniet, lai pietuvinātu",
             "proto_photo_label": "📷 Reāls Foto ↗"
         }
@@ -534,6 +534,7 @@
 
     function t(key, params) {
         let text = DICTIONARIES[currentLang]?.[key] || DICTIONARIES.en?.[key] || key;
+        if (typeof window !== 'undefined' && window.WOF_CLEAN_GATE && /^gps_/.test(key)) text = text.replace(/^(?:📍|⚡|🔄)s*/u, '');
         if (params && typeof params === 'object') {
             Object.entries(params).forEach(([k, v]) => {
                 text = text.replace(new RegExp(`\\{${k}\\}`, 'g'), String(v));
@@ -582,15 +583,16 @@
     }
 
     function createSwitcherHTML(customClass = '') {
+        const flag = (f) => (typeof window !== 'undefined' && window.WOF_CLEAN_GATE ? '' : f + ' ');
         const isEn = currentLang === 'en';
         const isLv = currentLang === 'lv';
         return `
             <div class="lang-switcher ${customClass}" role="group" aria-label="Language Selector" style="pointer-events: auto; z-index: 9999;">
                 <button type="button" class="lang-switcher-btn ${isEn ? 'active' : ''}" data-lang="en" onclick="event.stopPropagation(); window.i18n.setLanguage('en')" style="pointer-events: auto; cursor: pointer;">
-                    EN
+                    ${flag('🇬🇧')}EN
                 </button>
                 <button type="button" class="lang-switcher-btn ${isLv ? 'active' : ''}" data-lang="lv" onclick="event.stopPropagation(); window.i18n.setLanguage('lv')" style="pointer-events: auto; cursor: pointer;">
-                    LV
+                    ${flag('🇱🇻')}LV
                 </button>
             </div>
         `;
