@@ -1360,6 +1360,50 @@
 
         /* ── All 34 Bespoke Realistic 3D Model Builders ── */
         const BUILDERS = {
+            // The pictures uploaded with an entry, framed on a carousel with the cover in front.
+            gallery(a, p) {
+                const urls = ((p && Array.isArray(p.images) && p.images.length) ? p.images : (p && p.photo ? [p.photo] : [])).slice(0, 6);
+                const n = urls.length;
+                if (!n) return BUILDERS.iot(a);
+                const g = new THREE.Group();
+                const loader = new THREE.TextureLoader();
+                loader.setCrossOrigin('anonymous');
+                const H = n === 1 ? 1.5 : n === 2 ? 1.2 : 1.0;
+                const W = H * 4 / 3;
+                const R = n === 1 ? 0 : n === 2 ? 0.45 : (W / 2) / Math.tan(Math.PI / n) + 0.25;
+                const maxW = n === 1 ? H * 1.9 : W;
+                urls.forEach((url, i) => {
+                    const ang = (i / n) * Math.PI * 2;
+                    const panel = new THREE.Group();
+                    panel.position.set(Math.sin(ang) * R, 0.05, Math.cos(ang) * R);
+                    panel.rotation.y = ang;
+                    const frame = new THREE.Mesh(new THREE.BoxGeometry(W + 0.08, H + 0.08, 0.06), createPBRMat('#14171d'));
+                    const picMat = new THREE.MeshBasicMaterial({ color: 0x1b1f2a });
+                    const picGeo = new THREE.PlaneGeometry(W, H);
+                    const front = new THREE.Mesh(picGeo, picMat);
+                    front.position.z = 0.032;
+                    const back = new THREE.Mesh(picGeo, picMat);
+                    back.position.z = -0.032;
+                    back.rotation.y = Math.PI;
+                    const edge = new THREE.Mesh(new THREE.BoxGeometry(W + 0.08, 0.025, 0.07), createPBRMat(a, a, 0.8));
+                    edge.position.y = -(H / 2 + 0.055);
+                    panel.add(frame, front, back, edge);
+                    g.add(panel);
+                    loader.load(url, tex => {
+                        tex.colorSpace = THREE.SRGBColorSpace;
+                        const ratio = Math.min(Math.max((tex.image.width / tex.image.height) || 4 / 3, 0.5), 2.4);
+                        let w = H * ratio, h = H;
+                        if (w > maxW) { h = H * maxW / w; w = maxW; }
+                        const geo = new THREE.PlaneGeometry(w, h);
+                        front.geometry = geo; back.geometry = geo; picGeo.dispose();
+                        frame.geometry.dispose(); frame.geometry = new THREE.BoxGeometry(w + 0.08, h + 0.08, 0.06);
+                        edge.scale.x = (w + 0.08) / (W + 0.08);
+                        edge.position.y = -(h / 2 + 0.055);
+                        picMat.map = tex; picMat.color.set(0xffffff); picMat.needsUpdate = true;
+                    }, undefined, () => {});
+                });
+                return g;
+            },
             uav3d(a) {
                 const g = new THREE.Group();
                 // 1. Center Carbon Fiber Fuselage
@@ -2781,7 +2825,7 @@
 
             const builder = BUILDERS[p.kind] || BUILDERS.iot;
             try {
-                const model = builder(p.accent || '#ffb020');
+                const model = builder(p.accent || '#ffb020', p);
                 if (currentRenderMode === 'exploded') {
                     model.children.forEach((c) => {
                         c.position.x *= 1.45;
